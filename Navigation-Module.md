@@ -1,0 +1,1 @@
+This module handles all the navigation tasks, such as mapping, going from one map point to another, fetching, returning to base.
