@@ -12,9 +12,10 @@ All the above 4 modules together form the architecture of the software system of
 
 
 ![](https://github.com/Yiping-Steven/turtleGripper/blob/main/doc/TaskManager-in-detail.png)
+The same diagram but more implementation-oriented:
 ![](https://github.com/Yiping-Steven/turtleGripper/blob/main/doc/Overall%20Framework.png)
 
 Here's a pdf download [link](https://lucid.app/publicSegments/view/32049ea5-5bec-437c-b721-0ff24e07a5b6)  for your convenience.
 For contributor's convenience, here's the [link](https://lucid.app/lucidchart/invitations/accept/inv_9d32309c-defc-4a61-884c-60501b5e0058) to modify this diagram.
 
-Other than the 4 modules, we also have 2 independent packages, one creates the robot model and the other creates the Gazebo simulation environment. They are the **all_description** and the **tgrip_gazebo** packages.
+Besides the 4 modules above, we also have 2 independent packages, one creates the robot model and the other creates the Gazebo simulation environment. They are the **all_description** and the **tgrip_gazebo** packages.
