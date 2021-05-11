@@ -6,6 +6,8 @@ This code repo holds all the packages necessary for the turtleGripper to functio
 3. **man_module**: To handle all the **manipulation** tasks.
 4. **mng_module**: To **manage** the interaction among above three modules and to provide a user interface for the user to command.
 
+For more detailed information, please refer to the corresponding subpages.
+
 All the above 4 modules together form the architecture of the software system of the turtleGripper. Here's a diagram showing the architecture of it.
 
 
