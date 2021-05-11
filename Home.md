@@ -2,7 +2,7 @@ Welcome to the turtleGripper wiki!
 
 This code repo holds all the packages necessary for the turtleGripper to function. And most of them are categorized into the following 4 modules:
 1. **nav_module**: To handle all the **navigation** tasks.
-2. **cv_module**: To handle all the **recognition** tasks.
+2. **cv_module**: To handle all the **vision** tasks.
 3. **man_module**: To handle all the **manipulation** tasks.
 4. **mng_module**: To **manage** all the tasks and interaction among above three modules and to provide a user interface for the user to command.
 
