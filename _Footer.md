@@ -6,4 +6,4 @@ Let's realize the dream of throwing your socks freeeely! LoL
 
 양말을 자유롭게 던지는 꿈을 실현합시다! LoL 
 
-Goal: Searching and Picking up socks. On it. 🤖 
+Goal: Searching for and Picking up socks. On it. 🤖 
