@@ -18,4 +18,4 @@ For contributor's convenience, here's the [link](https://lucid.app/lucidchart/in
 
 5. The **simulation module**: Besides the 4 core modules above, we also have 2 independent packages, one creates the robot model and the other creates the Gazebo simulation environment. They are the **all_description** and the **tgrip_gazebo** packages. Together they consist the simulation module.
 
-For more detailed information, please refer to the corresponding subpages for each module.
+For more detailed information, please refer to the corresponding subpages for each module, still under construction.
