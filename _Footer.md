@@ -1,6 +1,6 @@
 Let's realize the dream of throwing your socks freeeely! LoL
 
-我们的目标是实现丢袜子自由！LoL
+我们的梦想是实现丢袜子自由！LoL
 
 Давайте воплотим в жизнь мечту свободно бросить носки! LoL
 
