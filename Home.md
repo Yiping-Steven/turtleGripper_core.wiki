@@ -6,7 +6,7 @@ This code repo holds all the packages necessary for the turtleGripper to functio
 3. **man_module**: To handle all the **manipulation** tasks.
 4. **mng_module**: To **manage** all the tasks and interaction among above three modules and to provide a user interface for the user to command.
 
-All the above 4 modules together form the architecture of the software system of the turtleGripper. Here's a diagram showing the architecture of it.
+All the above 4 modules together form the architecture of the software system of the turtleGripper. Here's a diagram showing the conceptual design of it. ( There's a similar diagram in the mng_module subpage, showing what we actually did. )
 
 
 ![](https://github.com/Yiping-Steven/turtleGripper/blob/main/doc/TaskManager-in-detail.png)
